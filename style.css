@@ -1,0 +1,242 @@
+/* Основные настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #171717;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Шапка */
+.header {
+    width: 100%;
+    min-height: 76px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo, .footer-logo {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: #555555;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav a:hover, .back-top:hover {
+    color: #8065bd;
+}
+
+/* Первый экран */
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 65px 24px 75px;
+    text-align: center;
+}
+
+.hero-photo {
+    width: min(100%, 560px);
+    height: 300px;
+    margin: 0 auto 48px;
+    overflow: hidden;
+    background: #f3f3f3;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.eyebrow {
+    color: #888888;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 76px);
+    line-height: 1.1;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    color: #777777;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.site-link, .accent {
+    color: #8065bd;
+}
+
+.site-link {
+    display: inline-block;
+    font-size: 19px;
+    margin-top: 5px;
+}
+
+.site-link span {
+    font-size: 15px;
+}
+
+/* Разделы */
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 55px 24px 70px;
+}
+
+.section-heading {
+    margin-bottom: 42px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: clamp(29px, 5vw, 42px);
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.contact-list, .details-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 55px;
+    row-gap: 38px;
+}
+
+.info-item {
+    min-width: 0;
+}
+
+.label {
+    color: #888888;
+    font-size: 17px;
+    margin-bottom: 3px;
+}
+
+.value {
+    font-size: 21px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+a.value:hover {
+    color: #8065bd;
+}
+
+.details-section {
+    border-top: 1px solid #eeeeee;
+}
+
+.details-list {
+    row-gap: 34px;
+}
+
+/* Подвал */
+.footer {
+    border-top: 1px solid #eeeeee;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: #777777;
+    font-size: 14px;
+}
+
+.footer-logo {
+    color: #171717;
+}
+
+.back-top {
+    color: #8065bd;
+}
+
+/* Адаптация под телефон */
+@media (max-width: 650px) {
+    .header {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .hero {
+        padding: 35px 20px 50px;
+    }
+
+    .hero-photo {
+        height: 220px;
+        margin-bottom: 35px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 42px 22px 50px;
+    }
+
+    .contact-list, .details-list {
+        grid-template-columns: 1fr;
+        row-gap: 27px;
+    }
+
+    .label {
+        font-size: 15px;
+    }
+
+    .value {
+        font-size: 19px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
